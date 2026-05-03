@@ -1,0 +1,16 @@
+/Users/william 1/Desktop/ECommerceAsRestFul/src/Application/bin/Debug/net9.0/Application.deps.json
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Application/bin/Debug/net9.0/Application.dll
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Application/bin/Debug/net9.0/Application.pdb
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Application/bin/Debug/net9.0/Domin.dll
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Application/bin/Debug/net9.0/Domin.pdb
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Application/obj/Debug/net9.0/Application.csproj.AssemblyReference.cache
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Application/obj/Debug/net9.0/Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Application/obj/Debug/net9.0/Application.AssemblyInfoInputs.cache
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Application/obj/Debug/net9.0/Application.AssemblyInfo.cs
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Application/obj/Debug/net9.0/Application.csproj.CoreCompileInputs.cache
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Application/obj/Debug/net9.0/Application.sourcelink.json
+/Users/william 1/Desktop/ECommerceAsRestFul/src/Application/obj/Debug/net9.0/Applicat.44B5EDA2.Up2Date
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Application/obj/Debug/net9.0/Application.dll
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Application/obj/Debug/net9.0/refint/Application.dll
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Application/obj/Debug/net9.0/Application.pdb
+/Users/william 1/Desktop/ECommerceAsRestFul/src/Application/obj/Debug/net9.0/ref/Application.dll

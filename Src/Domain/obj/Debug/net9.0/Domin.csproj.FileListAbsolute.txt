@@ -1,0 +1,12 @@
+/Users/william 1/Desktop/ECommerceAsRestFul/src/Domain/bin/Debug/net9.0/Domin.deps.json
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Domain/bin/Debug/net9.0/Domin.dll
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Domain/bin/Debug/net9.0/Domin.pdb
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Domain/obj/Debug/net9.0/Domin.GeneratedMSBuildEditorConfig.editorconfig
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Domain/obj/Debug/net9.0/Domin.AssemblyInfoInputs.cache
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Domain/obj/Debug/net9.0/Domin.AssemblyInfo.cs
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Domain/obj/Debug/net9.0/Domin.csproj.CoreCompileInputs.cache
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Domain/obj/Debug/net9.0/Domin.sourcelink.json
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Domain/obj/Debug/net9.0/Domin.dll
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Domain/obj/Debug/net9.0/refint/Domin.dll
+/Users/william 1/Desktop/ECommerceAsRestFul/Src/Domain/obj/Debug/net9.0/Domin.pdb
+/Users/william 1/Desktop/ECommerceAsRestFul/src/Domain/obj/Debug/net9.0/ref/Domin.dll
